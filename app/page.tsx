@@ -303,7 +303,7 @@ export default function Home() {
           <nav style={{ display: "flex", gap: 18, fontSize: 11, letterSpacing: ".1em", textTransform: "uppercase", flexWrap: "wrap", justifyContent: "flex-end" }}>
             <a href="#story" style={{ textDecoration: "none" }}>Our Story</a>
             <a href="#reasons" style={{ textDecoration: "none" }}>Why You</a>
-            <a href="#wall" style={{ textDecoration: "none" }}>Love Wall</a>
+            <a href="#wall" style={{ textDecoration: "none" }}>Little Things</a>
             <a href="#letter" style={{ textDecoration: "none" }}>Letter</a>
           </nav>
         </div>
@@ -397,7 +397,7 @@ export default function Home() {
           <div data-reveal style={{ textAlign: "center" }}>
             <p className="eyebrow">Our story so far</p>
             <h2 className="serif" style={{ fontSize: "clamp(36px,6vw,60px)", fontWeight: 500, letterSpacing: "-.03em", margin: "14px 0 10px" }}><span data-split-scroll>4+ years of </span><em data-split-scroll style={{ color: "var(--rose)" }}>us.</em></h2>
-            <p style={{ color: "var(--muted)", maxWidth: 520, margin: "0 auto", lineHeight: 1.8 }}>Every chapter with you is my favorite chapter. The line draws itself as you scroll — just like us, still being written.</p>
+            <p style={{ color: "var(--muted)", maxWidth: 520, margin: "0 auto", lineHeight: 1.8 }}>Every chapter with you is my favorite chapter. And somehow, the best parts of our story are still waiting to be written.</p>
           </div>
           <div data-timeline style={{ maxWidth: 760, margin: "56px auto 0", position: "relative" }}>
             <div aria-hidden style={{ position: "absolute", left: 19, top: 6, bottom: 6, width: 2, background: "rgba(198,93,116,.16)", borderRadius: 2 }} />
@@ -452,13 +452,13 @@ export default function Home() {
         </div>
       </section>
 
-      {/* LOVE WALL */}
+      {/* LITTLE THINGS I CARRY WITH ME */}
       <section id="wall" style={{ padding: "90px 0", background: "var(--cream2)", overflow: "hidden" }}>
         <div className="wrap">
           <div data-reveal style={{ textAlign: "center" }}>
-            <p className="eyebrow">Live &amp; interactive</p>
-            <h2 className="serif" style={{ fontSize: "clamp(36px,6vw,58px)", fontWeight: 500, letterSpacing: "-.03em", margin: "14px 0 10px" }}><span data-split-scroll>Her love </span><em data-split-scroll style={{ color: "var(--rose)" }}>wall</em><span> ♡</span></h2>
-            <p style={{ color: "var(--muted)", maxWidth: 540, margin: "0 auto 42px", lineHeight: 1.8 }}>Real hearts, saved in real time. Send her one — and leave a note she can come back to whenever she needs a smile.</p>
+            <p className="eyebrow">Little things I carry with me</p>
+            <h2 className="serif" style={{ fontSize: "clamp(36px,6vw,58px)", fontWeight: 500, letterSpacing: "-.03em", margin: "14px 0 10px" }}><span data-split-scroll>My heart keeps </span><em data-split-scroll style={{ color: "var(--rose)" }}>choosing you.</em></h2>
+            <p style={{ color: "var(--muted)", maxWidth: 540, margin: "0 auto 42px", lineHeight: 1.8 }}>Not every love fits into a grand gesture. Most of mine lives in the quiet, ordinary moments I get to share with you.</p>
           </div>
           <LoveWall />
         </div>
@@ -507,9 +507,9 @@ export default function Home() {
       </section>
 
       <footer style={{ padding: "30px 20px", textAlign: "center", color: "#967c76", fontSize: 12, letterSpacing: ".06em", lineHeight: 1.8 }}>
-        Made for Pooja, with all the love in my heart <span style={{ color: "var(--rose)" }}>♥</span><br />
-        4+ years down · forever to go · Next.js + GSAP + Lenis, built with love
-      </footer>
+  Made for Pooja, with all the love in my heart <span style={{ color: "var(--rose)" }}>♥</span><br />
+  4+ years down · forever to go · every moment, still falling for you
+</footer>
     </main>
   );
 }
