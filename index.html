@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7efe9" />
+  <meta name="description" content="A little love letter for Pooja, my Valine." />
+  <title>For Pooja, with all my heart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root { --cream:#f7efe9; --ink:#342323; --muted:#816e69; --rose:#bd6575; --wine:#7e3949; --peach:#e9b2a0; }
+    * { box-sizing:border-box }
+    html { scroll-behavior:smooth }
+    body { margin:0; color:var(--ink); background:var(--cream); font-family:'DM Sans',sans-serif; overflow-x:hidden }
+    a { color:inherit }
+    .grain { position:fixed; inset:0; pointer-events:none; z-index:5; opacity:.13; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E") }
+    .nav { position:absolute; z-index:2; top:0; left:0; width:100%; padding:28px 6vw; display:flex; justify-content:space-between; align-items:center; font-size:12px; letter-spacing:.16em; text-transform:uppercase }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.1em }
+    .brand-mark { color:var(--rose); font-size:20px }
+    .nav-note { color:var(--muted) }
+    .hero { min-height:780px; min-height:100svh; position:relative; display:grid; place-items:center; padding:110px 24px 80px; overflow:hidden; background:radial-gradient(ellipse at 50% 50%,#fff9f4 0%,#f7efe9 57%,#f0dfd6 100%) }
+    .orb { position:absolute; width:min(67vw,760px); aspect-ratio:1; border-radius:50%; border:1px solid rgba(189,101,117,.18); left:50%; top:51%; transform:translate(-50%,-50%); box-shadow:0 0 0 38px rgba(189,101,117,.025),0 0 0 90px rgba(189,101,117,.02) }
+    .orb:before,.orb:after { content:''; position:absolute; border-radius:50%; border:1px solid rgba(189,101,117,.12); inset:12% }
+    .orb:after { inset:25%; border-color:rgba(189,101,117,.16) }
+    .hero-content { position:relative; text-align:center; max-width:900px; z-index:1 }
+    .eyebrow { color:var(--rose); letter-spacing:.24em; text-transform:uppercase; font-size:11px; font-weight:700; margin:0 0 24px; animation:rise .8s both }
+    h1 { font-family:'Playfair Display',serif; font-size:clamp(65px,12vw,150px); line-height:.92; letter-spacing:-.055em; font-weight:500; margin:0; animation:rise .9s .1s both }
+    h1 em { color:var(--rose); font-weight:500 }
+    .hero-copy { margin:30px auto 0; font-size:clamp(15px,2vw,18px); line-height:1.8; max-width:500px; color:var(--muted); animation:rise .9s .2s both }
+    .hero-copy strong { color:var(--ink); font-weight:600 }
+    .cta { margin-top:32px; display:inline-flex; align-items:center; gap:11px; border:1px solid var(--rose); border-radius:100px; padding:14px 22px; text-decoration:none; color:var(--wine); font-size:13px; font-weight:600; transition:.25s; animation:rise .9s .3s both }
+    .cta:hover { color:white; background:var(--wine); border-color:var(--wine); transform:translateY(-2px) }
+    .cta span { font-size:17px; transition:transform .25s }.cta:hover span { transform:translateY(3px) }
+    .float-heart { position:absolute; color:var(--rose); opacity:.48; font-size:20px; animation:float 6s ease-in-out infinite }
+    .h1 { top:24%; left:17%; animation-delay:-2s }.h2 { top:30%; right:16%; font-size:13px; animation-delay:-4s }.h3 { bottom:22%; left:24%; font-size:14px; animation-delay:-1s }.h4 { bottom:23%; right:22%; animation-delay:-3s }
+    .scroll-cue { position:absolute; bottom:25px; left:50%; transform:translateX(-50%); color:#9c8580; font-size:10px; letter-spacing:.2em; text-transform:uppercase }
+    .scroll-cue:after { content:''; display:block; width:1px; height:28px; background:var(--rose); margin:12px auto 0; transform-origin:top; animation:scrollline 1.6s infinite }
+    .section { padding:130px 7vw; position:relative }
+    .intro { display:grid; grid-template-columns:1fr 1.2fr; gap:9vw; align-items:center; max-width:1120px; margin:auto }
+    .section-label { color:var(--rose); font-size:11px; letter-spacing:.2em; text-transform:uppercase; font-weight:700 }
+    .intro h2,.letter h2 { font:500 clamp(38px,6vw,68px)/1.1 'Playfair Display',serif; letter-spacing:-.04em; margin:20px 0 }
+    .intro h2 em { color:var(--rose) }
+    .intro-text { color:var(--muted); font-size:16px; line-height:1.95; max-width:560px }
+    .quote { margin-top:30px; padding:18px 0 18px 20px; border-left:1px solid var(--peach); color:var(--wine); font:italic 20px/1.5 'Playfair Display',serif }
+    .seal { width:min(100%,340px); aspect-ratio:1; margin:auto; border-radius:50%; background:linear-gradient(145deg,#f4d8ce,#e8b7aa 55%,#d48688); display:grid; place-items:center; position:relative; box-shadow:20px 25px 70px #9d5b5b2a; transform:rotate(-7deg) }
+    .seal:before { content:''; position:absolute; inset:13px; border:1px solid #fff8; border-radius:50% }
+    .seal-inner { text-align:center; color:#fff9f2; transform:rotate(7deg) }
+    .seal-heart { font-size:44px; line-height:1; display:block; margin-bottom:15px }
+    .seal-name { font:italic 52px 'Playfair Display',serif }
+    .seal-caption { display:block; font-size:9px; letter-spacing:.22em; text-transform:uppercase; margin-top:12px }
+    .reasons { background:#efe1da; padding-top:110px; padding-bottom:120px }
+    .reasons-wrap { max-width:1120px; margin:auto }
+    .reasons-head { display:flex; justify-content:space-between; align-items:end; gap:30px; margin-bottom:52px }
+    .reasons h2 { font:500 clamp(38px,6vw,68px)/1.05 'Playfair Display',serif; letter-spacing:-.04em; margin:16px 0 0 }
+    .reasons-head p { max-width:280px; color:var(--muted); font-size:14px; line-height:1.8; margin:0 }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid #c9aaa0; border-bottom:1px solid #c9aaa0 }
+    .card { padding:30px 27px 34px; min-height:220px; border-right:1px solid #c9aaa0 }
+    .card:last-child { border-right:0 }
+    .card-num { color:var(--rose); font:italic 18px 'Playfair Display',serif }
+    .card h3 { font:500 25px 'Playfair Display',serif; margin:35px 0 12px }
+    .card p { font-size:13px; line-height:1.8; color:var(--muted); margin:0 }
+    .letter { min-height:620px; display:grid; place-items:center; text-align:center; background:#753947; color:#fff6f0; overflow:hidden }
+    .letter:before,.letter:after { content:'♡'; position:absolute; font:250px 'Playfair Display',serif; color:#ffffff0a; transform:rotate(-15deg) }.letter:before { top:0; left:5% }.letter:after { bottom:-90px; right:4%; transform:rotate(12deg) }
+    .letter-inner { max-width:690px; position:relative; z-index:1 }
+    .letter .section-label { color:#e9b2a0 }
+    .letter h2 { font-size:clamp(42px,7vw,80px); margin:22px 0 25px }
+    .letter p { color:#f0d8d4; line-height:1.9; font-size:16px }
+    .letter-sign { color:#f1b6ad; font:italic 26px 'Playfair Display',serif; margin-top:32px }
+    .heart-button { margin-top:30px; cursor:pointer; color:#fff6f0; background:transparent; border:1px solid #e9b2a088; padding:12px 18px; border-radius:40px; font:500 12px 'DM Sans',sans-serif; letter-spacing:.08em; transition:.2s }
+    .heart-button:hover { background:#ffffff18; transform:scale(1.04) }
+    .heart-button span { color:#f3b6ae; padding-left:8px }
+    .footer { padding:28px 6vw; text-align:center; color:#927d77; font-size:11px; letter-spacing:.08em }
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity .75s,transform .75s }.reveal.visible { opacity:1; transform:none }
+    .burst { position:fixed; pointer-events:none; z-index:10; animation:burst 900ms ease-out forwards }
+    @keyframes rise { from {opacity:0;transform:translateY(18px)} to {opacity:1;transform:translateY(0)} }
+    @keyframes float { 0%,100% { transform:translateY(0) rotate(-8deg) } 50% { transform:translateY(-18px) rotate(8deg) } }
+    @keyframes scrollline { 0% { transform:scaleY(0); transform-origin:top } 50% { transform:scaleY(1); transform-origin:top } 51% { transform-origin:bottom } 100% { transform:scaleY(0); transform-origin:bottom } }
+    @keyframes burst { 0% { opacity:1; transform:translate(0,0) scale(.5) } 100% { opacity:0; transform:translate(var(--x),var(--y)) scale(1.4) rotate(25deg) } }
+    @media (max-width:700px) {
+      .nav { padding:21px 22px }.nav-note { font-size:9px }.hero { min-height:750px; min-height:100svh; padding-top:100px }.orb { width:95vw }.h1 { left:8%; top:23% }.h2 { right:8%; top:28% }.h3 { left:10%; bottom:19% }.h4 { right:10%; bottom:19% }
+      .section { padding:88px 25px }.intro { grid-template-columns:1fr; gap:50px }.intro-copy { order:0 }.seal { width:min(76vw,290px); order:1 }.intro-text { font-size:15px }.quote { font-size:18px }
+      .reasons { padding-top:80px; padding-bottom:85px }.reasons-head { display:block; margin-bottom:33px }.reasons-head p { margin-top:20px }.cards { grid-template-columns:1fr }.card { min-height:0; padding:24px 4px; border-right:0; border-bottom:1px solid #c9aaa0 }.card:last-child { border-bottom:0 }.card h3 { margin:15px 0 8px }.letter { min-height:590px }.letter p { font-size:15px }.footer { padding:24px 18px }
+    }
+    @media (prefers-reduced-motion:reduce) { *,*:before,*:after { animation-duration:.01ms!important; animation-iteration-count:1!important; scroll-behavior:auto!important; transition-duration:.01ms!important } .reveal { opacity:1; transform:none } }
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <nav class="nav"><div class="brand"><span class="brand-mark">♡</span> A little note</div><div class="nav-note">Made with love, just for you</div></nav>
+  <main>
+    <section class="hero" id="top">
+      <div class="orb" aria-hidden="true"></div><span class="float-heart h1">♡</span><span class="float-heart h2">✦</span><span class="float-heart h3">♡</span><span class="float-heart h4">✧</span>
+      <div class="hero-content"><p class="eyebrow">For the one who makes life softer</p><h1>My dearest<br><em>Pooja.</em></h1><p class="hero-copy">To the kindest heart I know, and the sweetest soul who makes every ordinary day feel a little more <strong>beautiful.</strong></p><a class="cta" href="#note">A note for you <span>↓</span></a></div>
+      <div class="scroll-cue">keep going</div>
+    </section>
+    <section class="section"><div class="intro">
+      <div class="intro-copy reveal"><div class="section-label">A few things I adore</div><h2>You make being<br>you look like <em>magic.</em></h2><p class="intro-text">Pooja, you have this lovely way of making people feel seen. Your warmth, your patience, the way you care so deeply — those things say everything about the beautiful person you are.</p><p class="intro-text">And when the world gets loud, just being near you feels like finding my way home. I hope you know how special you are, exactly as you are.</p><div class="quote">“My favorite place will always be wherever you are.”</div></div>
+      <div class="seal reveal" aria-label="A heart for Pooja"><div class="seal-inner"><span class="seal-heart">♡</span><span class="seal-name">Pooja</span><span class="seal-caption">my favorite person</span></div></div>
+    </div></section>
+    <section class="section reasons"><div class="reasons-wrap">
+      <div class="reasons-head reveal"><div><div class="section-label">If I had to put it into words</div><h2>There’s so much<br>to love about you.</h2></div><p>And still, somehow, a list could never hold all of it.</p></div>
+      <div class="cards reveal">
+        <article class="card"><span class="card-num">01 / your heart</span><h3>You care, so beautifully.</h3><p>The kindness you give so freely leaves a little light wherever you go.</p></article>
+        <article class="card"><span class="card-num">02 / your way</span><h3>You make me smile.</h3><p>Your laugh, your little quirks, the way you are — I treasure all of it.</p></article>
+        <article class="card"><span class="card-num">03 / just you</span><h3>You’re one of a kind.</h3><p>There’s nobody else like you, and I feel lucky that I get to love you.</p></article>
+      </div>
+    </div></section>
+    <section class="section letter" id="note"><div class="letter-inner reveal"><div class="section-label">Just between us</div><h2>My Valine,<br>my Pooja.</h2><p>I love you more than I can fit into one little page. Thank you for being you — for your gentle heart, your lovely spirit, and all the ways you make my life brighter. I hope this reminds you, today and every day, that you are cherished more than words can say.</p><div class="letter-sign">All my love, always ♡</div><button class="heart-button" id="loveBtn" type="button">Send a little love <span>♡</span></button></div></section>
+  </main>
+  <footer class="footer">Made for Pooja, with all the love in my heart <span style="color:#bd6575">♥</span></footer>
+  <script>
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }), { threshold: .16 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    document.getElementById('loveBtn').addEventListener('click', event => {
+      const button = event.currentTarget, rect = button.getBoundingClientRect();
+      for (let i = 0; i < 14; i++) {
+        const heart = document.createElement('span'); heart.className = 'burst'; heart.textContent = i % 3 ? '♥' : '♡';
+        heart.style.left = `${rect.left + rect.width / 2}px`; heart.style.top = `${rect.top + rect.height / 2}px`;
+        heart.style.color = ['#f3b6ae','#fff4ec','#e9b2a0'][i % 3]; heart.style.setProperty('--x', `${(Math.random() - .5) * 220}px`); heart.style.setProperty('--y', `${-40 - Math.random() * 150}px`);
+        document.body.appendChild(heart); setTimeout(() => heart.remove(), 950);
+      }
+      button.innerHTML = 'Love sent, Pooja <span>♥</span>';
+    });
+  </script>
+</body>
+</html>
